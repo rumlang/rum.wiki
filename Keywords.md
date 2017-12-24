@@ -16,4 +16,4 @@
 |`sprintf`|(sprintf "format" "string")|
 |`lambda`|lambda  function|
 
-Would you like to propose more operators? https://github.com/rumlang/rum/issues/60
+Would you like to propose more keywords? https://github.com/rumlang/rum/issues/60
