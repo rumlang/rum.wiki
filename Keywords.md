@@ -15,3 +15,5 @@
 |`print`|(print string)|
 |`sprintf`|(sprintf "format" "string")|
 |`lambda`|lambda  function|
+
+Would you like to propose more operators? https://github.com/rumlang/rum/issues/60
