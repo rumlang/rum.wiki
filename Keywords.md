@@ -6,6 +6,7 @@
 |`for`|for loop, (for (condition) (function)), (for (function) (array (1 2))), (for (declaration) (condition) (increment) (function))|
 |`if/else`|(if (condition) (if true) (optional if false))|
 |`import`|import package|
+|`load`|load file .rum this file point|
 |`let`|create/set variable|
 |`map`|create map|
 |`package`|declare package (package "name")|
