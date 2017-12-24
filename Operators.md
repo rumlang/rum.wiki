@@ -20,3 +20,5 @@
 |`&&`|logical and|
 |`\|\|`|logical or|
 |`!`|logical not|
+
+Would you like to propose more operators? https://github.com/rumlang/rum/issues/60
