@@ -16,5 +16,6 @@
 |`print`|(print string)|
 |`sprintf`|(sprintf "format" "string")|
 |`lambda`|lambda  function|
+|`.`|Invoke a method on golang value or get a field on struct golang value Ex: (. buf String)|
 
 Would you like to propose more keywords? https://github.com/rumlang/rum/issues/60
